@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - Docify</title>
+  <link rel="stylesheet" href="admin-dashboard.css"/>
+</head>
+<body>
+  <header class="navbar">
+    <h2>🧑‍💼 Admin Dashboard</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="admin-dashboard">
+    <section class="overview">
+      <h3>All Students Overview</h3>
+      <div id="studentList" class="student-list"></div>
+    </section>
+
+    <section class="file-section">
+      <h3>All Uploaded Files</h3>
+      <table id="fileTable">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>File Name</th>
+            <th>Type</th>
+            <th>Size</th>
+          </tr>
+        </thead>
+        <tbody id="fileTableBody">
+          <tr><td colspan="4">No files uploaded yet.</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Docify | Admin Panel</p>
+  </footer>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

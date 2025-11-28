@@ -1,0 +1,648 @@
+ /* Placement Page Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f8f9fa;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header/Navbar */
+    .navbar {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .navbar h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .navbar nav {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .navbar nav a {
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .navbar nav a:hover {
+      background-color: rgba(255,255,255,0.2);
+    }
+
+    .navbar nav a.active {
+      background-color: rgba(255,255,255,0.3);
+    }
+
+    /* Main Content */
+    .placement-container {
+      flex: 1;
+      padding: 2rem;
+      max-width: 1400px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* Page Header */
+    .page-header {
+      text-align: center;
+      margin-bottom: 3rem;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 3rem 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .page-header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    .page-header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .stat-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .stat-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .stat-number {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .stat-label {
+      color: #718096;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Portal Status Card */
+    .portal-status {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      border-left: 6px solid #48bb78;
+    }
+
+    .portal-status.closed {
+      border-left-color: #f56565;
+    }
+
+    .portal-status.upcoming {
+      border-left-color: #ed8936;
+    }
+
+    .status-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .status-icon {
+      font-size: 2rem;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .status-open { background: #c6f6d5; color: #276749; }
+    .status-closed { background: #fed7d7; color: #c53030; }
+    .status-upcoming { background: #feebc8; color: #dd6b20; }
+
+    .status-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #2d3748;
+    }
+
+    .status-description {
+      color: #718096;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .portal-dates {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .date-item {
+      padding: 1rem;
+      background: #f7fafc;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .date-label {
+      font-size: 0.9rem;
+      color: #718096;
+      margin-bottom: 0.5rem;
+    }
+
+    .date-value {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #2d3748;
+    }
+
+    /* Placement Drives Section */
+    .drives-section {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: between;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: #2d3748;
+    }
+
+    .view-all {
+      background: #667eea;
+      color: white;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .view-all:hover {
+      background: #5a6fd8;
+      transform: translateY(-2px);
+    }
+
+    .drives-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .drive-card {
+      background: #f7fafc;
+      border-radius: 12px;
+      padding: 1.5rem;
+      border: 2px solid #e2e8f0;
+      transition: all 0.3s ease;
+    }
+
+    .drive-card:hover {
+      border-color: #667eea;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    .drive-card.upcoming {
+      border-color: #ed8936;
+    }
+
+    .drive-card.ongoing {
+      border-color: #48bb78;
+    }
+
+    .drive-card.completed {
+      border-color: #4299e1;
+    }
+
+    .company-logo {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .drive-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 0.5rem;
+    }
+
+    .drive-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #4a5568;
+      font-size: 0.9rem;
+    }
+
+    .drive-status {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .status-upcoming { background: #feebc8; color: #dd6b20; }
+    .status-ongoing { background: #c6f6d5; color: #276749; }
+    .status-completed { background: #bee3f8; color: #2c5aa0; }
+
+    /* Alumni Placement Section */
+    .alumni-section {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .alumni-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .alumni-stat-card {
+      background: #f7fafc;
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .alumni-number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #667eea;
+      margin-bottom: 0.5rem;
+    }
+
+    .alumni-companies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .company-badge {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    /* Resources Section */
+    .resources-section {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .resources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .resource-card {
+      background: #f7fafc;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      transition: all 0.3s ease;
+      border: 2px solid transparent;
+    }
+
+    .resource-card:hover {
+      border-color: #667eea;
+      transform: translateY(-3px);
+    }
+
+    .resource-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .resource-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 1rem;
+    }
+
+    .resource-description {
+      color: #718096;
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .resource-link {
+      background: #667eea;
+      color: white;
+      text-decoration: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .resource-link:hover {
+      background: #5a6fd8;
+      transform: translateY(-2px);
+    }
+
+    /* Announcements Section */
+    .announcements-section {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      margin-bottom: 3rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .announcements-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .announcement-item {
+      padding: 1.5rem;
+      background: #f7fafc;
+      border-radius: 10px;
+      border-left: 4px solid #667eea;
+      transition: all 0.3s ease;
+    }
+
+    .announcement-item:hover {
+      background: #edf2f7;
+      transform: translateX(5px);
+    }
+
+    .announcement-item.important {
+      border-left-color: #f56565;
+      background: #fff5f5;
+    }
+
+    .announcement-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 0.5rem;
+    }
+
+    .announcement-meta {
+      display: flex;
+      gap: 1rem;
+      color: #718096;
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .announcement-description {
+      color: #4a5568;
+      line-height: 1.5;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      background: white;
+      border-radius: 15px;
+      padding: 2.5rem;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .contact-person {
+      text-align: center;
+      padding: 1.5rem;
+      background: #f7fafc;
+      border-radius: 10px;
+    }
+
+    .person-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      margin: 0 auto 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .person-name {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 0.5rem;
+    }
+
+    .person-role {
+      color: #718096;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .person-contact {
+      color: #4a5568;
+      font-size: 0.9rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #2d3748;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: auto;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 1rem;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      
+      .placement-container {
+        padding: 1rem;
+      }
+      
+      .page-header {
+        padding: 2rem 1rem;
+      }
+      
+      .page-header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .portal-dates {
+        grid-template-columns: 1fr;
+      }
+      
+      .drives-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .section-header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .navbar nav {
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+      }
+      
+      .navbar nav a {
+        text-align: center;
+      }
+      
+      .stats-section {
+        grid-template-columns: 1fr 1fr;
+      }
+      
+      .alumni-stats {
+        grid-template-columns: 1fr;
+      }
+      
+      .resources-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Dark Mode Support */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #1a202c;
+        color: #e2e8f0;
+      }
+      
+      .stat-card, .portal-status, .drives-section, 
+      .alumni-section, .resources-section, .announcements-section,
+      .contact-section {
+        background: #2d3748;
+        color: #e2e8f0;
+      }
+      
+      .drive-card, .alumni-stat-card, .resource-card,
+      .announcement-item, .contact-person {
+        background: #4a5568;
+      }
+      
+      .drive-title, .section-title, .person-name,
+      .announcement-title, .resource-title {
+        color: #e2e8f0;
+      }
+      
+      .stat-label, .status-description, .person-role,
+      .announcement-description, .resource-description {
+        color: #a0aec0;
+      }
+      
+      .date-item, .meta-item, .person-contact {
+        color: #cbd5e0;
+      }
+    }
+  

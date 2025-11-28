@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docify - Document Manager</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header class="navbar">
+    <h2>Dashboard</h2>
+    <nav>
+     
+      <a href="events.html">Events</a>
+      <a href="placement.html" class="active">Placement</a>
+      <a href="index.html">Home</a>
+      <a href="logout.html" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+    <div class="container">
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <h2>Upload Files</h2>
+            <form id="uploadForm" class="upload-form">
+                <div class="file-input-wrapper">
+                    <input type="file" id="fileInput" class="file-input" multiple>
+                    <label for="fileInput" class="file-input-label">📎 Choose Files</label>
+                </div>
+                
+                <div id="selectedFiles" class="selected-files">
+                    <h4>Selected Files:</h4>
+                    <ul id="fileListPreview" class="file-list-preview"></ul>
+                </div>
+
+                <button type="submit" class="btn-upload">
+                    <span>🚀 Upload Files</span>
+                    <div id="uploadSpinner" class="spinner" style="display: none;"></div>
+                </button>
+            </form>
+        </section>
+
+        <!-- Files List Section -->
+        <section class="files-section">
+            <h2>Your Files</h2>
+            <div id="loadSpinner" class="spinner"></div>
+            <div id="fileList" class="file-list">
+                <!-- Files will be displayed here -->
+            </div>
+        </section>
+    </div>
+
+    <!-- File Preview Modal -->
+    <div id="filePreviewModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-modal">&times;</button>
+            <h3 id="modalTitle">File Preview</h3>
+            <div id="modalBody">
+                <!-- File content will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+       <script src="js/dashboard.js"></script>
+</body>
+</html>
